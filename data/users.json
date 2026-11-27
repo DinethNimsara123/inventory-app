@@ -1,0 +1,18 @@
+[
+  {
+    "id": "b7e2f4a1-8c3d-4e9b-a1f2-100000000001",
+    "name": "Alice Morgan",
+    "email": "admin@inventory.com",
+    "role": "admin",
+    "passwordHash": "$2b$10$OodpPdqi1J/eLQf54UWONec1Fa0AezdbHBaArClcnE0kE9WzyhuOC",
+    "createdAt": "2026-01-10T09:00:00.000Z"
+  },
+  {
+    "id": "b7e2f4a1-8c3d-4e9b-a1f2-100000000002",
+    "name": "Sam Taylor",
+    "email": "user@inventory.com",
+    "role": "user",
+    "passwordHash": "$2b$10$3Rucoz1uIqx0MZxHK/T/..vR9ZUH4QX1J/cdqQJfN0LIRjPUMEDiK",
+    "createdAt": "2026-01-10T09:05:00.000Z"
+  }
+]
